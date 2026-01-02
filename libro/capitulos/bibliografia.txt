@@ -1,2 +1,5 @@
+
 Chacon S. and Straub. Pro Git. Apress.
 Loeliger J. and McCoullough, M. Versión control with Git.
+Hodson, R. Tutorial. Smashwords (2014).
+
