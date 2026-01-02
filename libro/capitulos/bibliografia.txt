@@ -1,1 +1,2 @@
-Chacon S. and Straus M.
+Scott Chacon and Ben Straub.Pro Git.
+Ryan Hodson Tutorial. Smashwords (2014).
